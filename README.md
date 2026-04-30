@@ -1,0 +1,1 @@
+Too bored to write a readme.
